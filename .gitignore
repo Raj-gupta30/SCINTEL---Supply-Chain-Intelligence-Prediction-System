@@ -1,0 +1,49 @@
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables and Secrets
+.env
+.env.*
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Model Files
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Log Files
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
+
+# Generated Synthetic Data
+data/synthetic/
+
+# Processed Data
+data/processed/
+
+# Experiment Outputs
+mlruns/
+outputs/
